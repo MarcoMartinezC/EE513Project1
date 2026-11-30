@@ -24,7 +24,7 @@ Characterize a Nikon Z50 as a measuring instrument from its raw files: lens geom
 
 ## Results
 
-Filled in from `results.json` by `make_datasheet.py`. Full datasheet: `datasheet.pdf`.
+Filled in from `results.json` by `make_datasheet.py`. Full datasheet: `Nikon Z50 datasheet.pdf`.
 
 <!-- RESULTS:START -->
 | Quantity (`results.json` key) | Value ± 1σ | Unit |
