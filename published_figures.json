@@ -1,0 +1,11 @@
+{
+  "_README": "Published figures used for comparison in the datasheet. Inputs, not measurements; each has its source. Nikon does not publish read noise, gain, full well, MTF or colour accuracy, so independent measurements are used where noted.",
+  "sensor_width_mm":   {"value": 23.5,  "source": "Nikon Z 50 specifications (imaging.nikon.com/lineup/mirrorless/z_50/)", "kind": "manufacturer"},
+  "sensor_height_mm":  {"value": 15.7,  "source": "Nikon Z 50 specifications", "kind": "manufacturer"},
+  "image_width_px":    {"value": 5568,  "source": "Nikon Z 50 specifications, DX image area L", "kind": "manufacturer"},
+  "image_height_px":   {"value": 3712,  "source": "Nikon Z 50 specifications, DX image area L", "kind": "manufacturer"},
+  "raw_bit_depth":     {"value": 14,    "source": "Nikon Z 50 specifications, NEF (RAW) 12 or 14 bit", "kind": "manufacturer"},
+  "full_well_e":       {"value": 48000, "source": "J. Kasson, 'Nikon Z50 RN, FWC, and PDR', blog.kasson.com (base ISO, approximate)", "kind": "independent"},
+  "dxomark_dr_ev":     {"value": 13.6,  "source": "DxOMark Landscape score as listed by apotelyt.com (SNR = 1, normalized to an 8 MP print)", "kind": "independent"},
+  "conversion_gain_change_iso": {"value": 400, "source": "J. Kasson, blog.kasson.com: higher conversion gain from ISO 400", "kind": "independent"}
+}

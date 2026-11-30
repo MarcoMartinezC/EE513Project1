@@ -1,0 +1,9 @@
+data/
+dist/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*.NEF
+*.nef
+datasheet.html
+.DS_Store
